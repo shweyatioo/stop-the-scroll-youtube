@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Stop the Scroll — YouTube Focus",
+  "version": "1.0.0",
+  "description": "Keep YouTube useful. Hide feeds, Shorts, recommendations and comments, and turn off autoplay.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "Stop the Scroll" },
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*", "https://youtube.com/*"],
+    "js": ["settings.js", "content.js"],
+    "css": ["content.css"],
+    "run_at": "document_start"
+  }]
+}

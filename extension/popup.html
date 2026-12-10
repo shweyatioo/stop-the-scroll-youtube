@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stop the Scroll</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="settings.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header><span class="eyebrow">A LITTLE SPACE TO FOCUS</span><h1>Stop the Scroll<span>.</span></h1><p>Watch what you came for.</p></header>
+  <main>
+    <label class="master"><span>Focus mode<small>Your settings apply to open YouTube tabs.</small></span><input type="checkbox" id="enabled" role="switch"></label>
+    <fieldset id="controls"><legend>LESS NOISE, MORE INTENTION</legend>
+      <label><span>Hide Home feed<small>Keep search and subscriptions.</small></span><input type="checkbox" id="home" role="switch"></label>
+      <label><span>Block Shorts<small>Hide shelves and leave Shorts pages.</small></span><input type="checkbox" id="shorts" role="switch"></label>
+      <label><span>Hide recommendations<small>No sidebar rabbit holes.</small></span><input type="checkbox" id="recommendations" role="switch"></label>
+      <label><span>Hide comments</span><input type="checkbox" id="comments" role="switch"></label>
+      <label><span>Hide end-screen suggestions</span><input type="checkbox" id="endscreen" role="switch"></label>
+      <label><span>Stop autoplay<small>Switch off YouTube’s autoplay control.</small></span><input type="checkbox" id="autoplay" role="switch"></label>
+    </fieldset>
+    <p id="status" role="status" aria-live="polite">Loading settings…</p>
+  </main>
+  <footer>Just your browser. No account. No tracking.</footer>
+</body>
+</html>
