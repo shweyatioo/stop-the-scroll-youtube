@@ -5,10 +5,8 @@ A small, local Chrome extension that makes YouTube easier to use intentionally.
 
 ## A little note
 
-i made this mainly to deal with my own YouTube Shorts addiction. i'd open YouTube for something useful and somehow end up scrolling through Shorts instead. so this is my little attempt to make it easier to watch what i actually came for, then leave haha.
 
-it's mostly a small thing i built for myself, but i'm putting it here in case anyone else has the same struggle. if it helps you spend a little less time scrolling too, i'd be happy :) hope it's useful!
-
+Made this to stop my YouTube Shorts addiction (esp on my laptop). Shared here for my fellow doomscrollers. 
 
 Enabled by default:
 - Hide the Home feed, while keeping search, subscriptions, playlists, and direct video links.
