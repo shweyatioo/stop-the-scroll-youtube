@@ -6,7 +6,7 @@ A small, local Chrome extension that makes YouTube easier to use intentionally.
 ## A little note
 
 
-Made this to stop my YouTube Shorts addiction (esp on my laptop). Shared here for my fellow doomscrollers. 🤪🤪
+🤪 Made this to stop my YouTube Shorts addiction (esp on my laptop). Shared here for my fellow doomscrollers. 🤪
 
 Enabled by default:
 - Hide the Home feed, while keeping search, subscriptions, playlists, and direct video links.
