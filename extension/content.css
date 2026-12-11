@@ -13,6 +13,8 @@ html[data-sts-recommendations] ytd-watch-next-secondary-results-renderer,
 html[data-sts-recommendations] #related,
 html[data-sts-comments] ytd-comments,
 html[data-sts-endscreen] .ytp-endscreen-content,
+html[data-sts-endscreen] .ytp-fullscreen-grid-stills-container,
+html[data-sts-endscreen] .ytp-modern-videowall-still,
 html[data-sts-endscreen] .ytp-ce-element,
 html[data-sts-endscreen] .ytp-cards-teaser,
 html[data-sts-autoplay] .ytp-next-button {
@@ -32,3 +34,4 @@ html[dark] #sts-home-message { color: #aaa; }
 html[dark] #sts-home-message h1 { color: #f1f1f1; }
 #sts-home-message[hidden] { display: none !important; }
 @media (max-width: 800px) { #sts-home-message { left: 90px; right: 24px; } }
+
