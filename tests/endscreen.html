@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en" data-sts-endscreen>
+<meta charset="utf-8">
+<title>End-screen regression fixture</title>
+<link rel="stylesheet" href="../extension/content.css">
+<h1>End-screen regression fixture</h1>
+<p>The suggestion links should only appear when the filter is off. The playback controls and ordinary link should always remain.</p>
+<label><input type="checkbox" checked onchange="document.documentElement.toggleAttribute('data-sts-endscreen', this.checked)"> Hide end-screen suggestions</label>
+<!-- Current YouTube markup observed during the live browser test. -->
+<div class="ytp-fullscreen-grid-stills-container"><a class="ytp-modern-videowall-still ytp-suggestion-set" href="#suggestion">Current suggestion</a></div>
+<div class="ytp-endscreen-content"><a href="#legacy">Legacy suggestion</a></div>
+<a class="ytp-modern-videowall-still" href="#standalone">Standalone suggestion</a>
+<div class="ytp-chrome-controls"><button>Replay</button><button>Settings</button></div>
+<a href="#ordinary">Ordinary video link</a>
+</html>
